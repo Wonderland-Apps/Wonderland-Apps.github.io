@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; FAQ · FoldGauge — 技术支持 · 开合有度</title>
+  <meta name="description" content="Contact Wonderland Apps for help with FoldGauge, including ruler calibration and Pro purchases. 开合有度常见问题、校准和恢复购买。" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #fff;
+      --text: #111318;
+      --muted: #515a67;
+      --border: rgba(17, 19, 24, .11);
+      --accent: #08745f;
+      --soft: #e8f7f2;
+      --amber: #db6900;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0d10;
+        --card: #16181e;
+        --text: #f3f5f8;
+        --muted: #b6beca;
+        --border: rgba(255, 255, 255, .12);
+        --accent: #43e0bb;
+        --soft: #15332e;
+        --amber: #ffb24e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-wrap: anywhere;
+    }
+    main { max-width: 780px; margin: auto; padding: 32px 20px 52px; }
+    nav, footer, .brand, .langs, .home { display: flex; align-items: center; }
+    nav, footer { flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 14px; }
+    nav { margin-bottom: 22px; }
+    a { color: var(--accent); font-weight: 600; text-underline-offset: .19em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 5px; }
+    .home { gap: 7px; min-height: 44px; text-decoration: none; }
+    .langs { gap: 2px; }
+    .langs a { padding: 10px 13px; border-radius: 24px; text-decoration: none; font-size: 14px; line-height: 24px; color: var(--muted); }
+    .langs a[aria-current], .langs a:hover { background: var(--soft); color: var(--accent); }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: clamp(20px, 5vw, 38px); scroll-margin-top: 90px; }
+    article + article { margin-top: 22px; }
+    article[hidden] { display: none; }
+    .brand { gap: 9px; font-weight: 650; font-size: 16px; }
+    .brand svg { width: 31px; height: 31px; }
+    .brand span { color: var(--muted); font-weight: 500; }
+    h1 { font-size: clamp(28px, 5vw, 36px); line-height: 1.2; margin: 19px 0 6px; letter-spacing: -.03em; }
+    h2 { font-size: 19px; line-height: 1.4; margin: 0 0 8px; }
+    h2, summary { text-wrap: pretty; }
+    .meta { font-size: 14px; margin: 0; }
+    p { margin: 8px 0 0; color: var(--muted); }
+    :lang(zh-Hans) p { line-height: 1.8; }
+    strong { color: var(--text); font-weight: 600; }
+    .intro { background: var(--soft); border-radius: 12px; color: var(--text); padding: 16px 18px; margin: 24px 0; }
+    .intro p { color: inherit; margin: 0; }
+    .intro a { display: inline-block; margin-top: 6px; }
+    section { margin-top: 26px; }
+    section + section, details + details { border-top: 1px solid var(--border); }
+    section + section { padding-top: 22px; margin-top: 22px; }
+    .related { display: inline-block; margin-top: 24px; padding: 8px 0; }
+    footer { margin-top: 22px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 510px) {
+      main { padding: 14px 12px 36px; }
+      nav { margin: 0 4px 12px; gap: 4px; }
+      article { border-radius: 16px; }
+      .langs a { font-size: 13px; padding: 10px 9px; }
+      .intro { padding: 14px; margin: 19px 0; }
+      footer { justify-content: center; flex-direction: column; gap: 6px; }
+    }
+    @media print {
+      nav { display: none; }
+      main, article { background: white; padding: 0; border: 0; }
+      section, details { break-inside: avoid; }
+    }
+    details { padding: 0; }
+    summary { cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 15px 0; font-weight: 600; line-height: 1.45; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: ""; width: 8px; height: 8px; margin-right: 5px; flex: none; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+    summary:hover, details[open] summary { color: var(--accent); }
+    details[open] summary::after { transform: rotate(225deg); }
+    details p:first-of-type { margin-top: 0; }
+    details p:last-of-type { padding-bottom: 18px; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Wonderland Apps">
+      <a class="home" href="../index.html">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10H3m6-6-6 6 6 6"/></svg>
+        Wonderland Apps
+      </a>
+      <div class="langs">
+        <a href="#en" lang="en" hreflang="en">English</a>
+        <a href="#zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </nav>
+
+    <article id="en" lang="en">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 26a21 21 0 0 1 21-21" stroke="var(--muted)" stroke-width="1.3" stroke-dasharray="1 3"/>
+          <path d="M5 26h24M5 26 22 7" />
+          <path d="M16 26a11 11 0 0 0-3.64-8.18" stroke="var(--amber)" />
+          <circle cx="5" cy="26" r="2.7" fill="var(--card)" />
+        </svg>
+        FoldGauge <span lang="zh-Hans">开合有度</span>
+      </div>
+      <h1>Support &amp; FAQ</h1>
+      <p class="meta">FoldGauge for iPhone · iOS 17 or later</p>
+      <div class="intro">
+        <p><strong>Contact Wonderland Apps</strong></p>
+        <p>Tell us your iPhone model, iOS version, which tool you used and what happened. Please hide private details in screenshots. Never send passwords or payment details.</p>
+        <a href="mailto:wldstudio@icloud.com?subject=FoldGauge%20Support">wldstudio@icloud.com</a>
+      </div>
+
+      <h2>Frequently asked questions</h2>
+      <details open>
+        <summary>Which tools work on my iPhone?</summary>
+        <p>On a standard iPhone, use the bottom bar to switch between Ruler, Level, Angle and Tilt. On iPhone Duo, you can also use the hinge to match an angle or measure the distance between the two edges in Caliper. Hinge features require compatible hardware and iOS 27.1 or later.</p>
+      </details>
+      <details>
+        <summary>How do I check the ruler’s scale?</summary>
+        <p>Align the zero line with one end of a known length and move the slider to the other end. If the reading is off, tap <strong>Calibrate</strong>. Match the two guides to the short side of a standard bank card or enter a known length, then save. No card number or photo is needed. Some calibration options require Pro.</p>
+      </details>
+      <details>
+        <summary>Why does Caliper ask for camera access?</summary>
+        <p>On iPhone Duo, Cover Sync uses an active camera session to show the reading on the cover display. The feature discards camera frames. To measure on the inner display only, turn off <strong>Cover Sync</strong> in Caliper.</p>
+        <p>If the outer reading is missing, check camera access in iPhone Settings and use Caliper full screen on the inner display. iOS controls when the cover display is available.</p>
+      </details>
+      <details>
+        <summary>How should I use size estimates?</summary>
+        <p>Check the correct ring sizing system or band size chart before ordering. A case and the position of the item can affect measurements. For a ring you own, use the on-screen guide to match its inner diameter.</p>
+        <p>Remove your fingers, wrist and any objects from the inner display before closing your phone. Do not press on the screen or squeeze your fingers or wrist. A stable reading only means the value has stopped changing. FoldGauge cannot detect pressure. See <a href="https://support.apple.com/en-us/149898">Apple’s iPhone Duo care guide</a>.</p>
+      </details>
+      <details>
+        <summary>How do I save or delete a measurement?</summary>
+        <p>Tap <strong>Log</strong> to save a reading. Open the logbook using the list icon to review or delete a record. To remove all records, go to <strong>Settings → Clear All Measurements</strong>. Images you saved to Photos remain in Photos.</p>
+      </details>
+      <details>
+        <summary>How do I restore Pro or reload its price?</summary>
+        <p>Use the Apple Account that made the purchase. In FoldGauge, open Settings, tap Pro, then tap <strong>Restore Purchases</strong>. If the price is missing, check your connection and App Store sign-in, then retry. If you were already charged, check your purchase history before trying to buy again. <a href="https://support.apple.com/en-us/108096">Apple purchase help</a></p>
+      </details>
+      <details>
+        <summary>How do I add a StandBy widget?</summary>
+        <p>Place your charging iPhone on its side and lock it. In StandBy, touch and hold the widget area, choose Add Widget and search for FoldGauge. Choose the Optical Dial Clock or Optical Focus Timer.</p>
+      </details>
+      <a class="related" href="./privacy.html#en">Privacy Policy →</a>
+    </article>
+
+    <article id="zh" lang="zh-Hans">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 26a21 21 0 0 1 21-21" stroke="var(--muted)" stroke-width="1.3" stroke-dasharray="1 3"/>
+          <path d="M5 26h24M5 26 22 7" />
+          <path d="M16 26a11 11 0 0 0-3.64-8.18" stroke="var(--amber)" />
+          <circle cx="5" cy="26" r="2.7" fill="var(--card)" />
+        </svg>
+        FoldGauge <span lang="zh-Hans">开合有度</span>
+      </div>
+      <h1>技术支持</h1>
+      <p class="meta">适用于运行 iOS 17 或更高版本的 iPhone</p>
+      <div class="intro">
+        <p><strong>联系 Wonderland Apps</strong></p>
+        <p>请告诉我们你的 iPhone 型号、iOS 版本、使用的工具和遇到的问题。发送截图前请遮盖私人信息，切勿发送密码或支付信息。</p>
+        <a href="mailto:wldstudio@icloud.com?subject=FoldGauge%20Support">wldstudio@icloud.com</a>
+      </div>
+
+      <h2>常见问题</h2>
+      <details open>
+        <summary>我的 iPhone 可以使用哪些工具？</summary>
+        <p>普通 iPhone 可以通过底栏切换直尺、水平仪、量角器和倾角仪。iPhone Duo 还能通过开合机身来复刻角度，或用卡尺测量两侧边缘之间的距离。铰链功能需要兼容的硬件及 iOS 27.1 或更高版本。</p>
+      </details>
+      <details>
+        <summary>直尺读数有偏差，怎么校准？</summary>
+        <p>把零线对准已知长度的一端，拖动滑块到另一端核对读数。如有偏差，点「校准」，将两条指示线对准标准银行卡的短边两端，或输入已知长度，调整后保存。无需输入卡号或拍照。部分校准选项需要 Pro。</p>
+      </details>
+      <details>
+        <summary>为什么卡尺需要相机权限？</summary>
+        <p>在 iPhone Duo 上，「外屏同步」通过相机会话让系统在外屏显示读数。此功能会直接丢弃相机画面。如果只想看内屏读数，可以在卡尺页面关闭「外屏同步」。</p>
+        <p>外屏没有读数时，请检查 iPhone「设置」中的相机权限，并在内屏全屏打开卡尺。外屏是否可用由系统决定。</p>
+      </details>
+      <details>
+        <summary>如何参考戒圈号和表带尺码？</summary>
+        <p>手机壳和物品摆放位置会影响读数。下单前请核对戒圈号标准或品牌的表带尺码表。如果手边已有合适的戒指，可以用直尺里的屏幕圆环比对内径。</p>
+        <p>合上手机前，请移开手指、手腕和内屏上的所有物品。不要按压内屏或挤压手指、手腕。读数稳定只表示数值变化较小，App 无法检测压力。可参阅 <a href="https://support.apple.com/en-us/149898">Apple 的 iPhone Duo 保养指南</a>。</p>
+      </details>
+      <details>
+        <summary>怎样保存或删除测量记录？</summary>
+        <p>点「记下」保存读数。点列表图标进入记录本，可以查看或删除单条记录。若要全部删除，前往「设置」→「清空全部测量记录」。已另存到系统相册的图片会继续保留。</p>
+      </details>
+      <details>
+        <summary>如何恢复 Pro？价格加载不出来怎么办？</summary>
+        <p>确认 App Store 登录的是购买时使用的 Apple 账户。在「开合有度」的设置中点 Pro，再点「恢复购买」。如果没有价格，请检查网络连接和 App Store 登录状态后重试。如果已经扣款，请先核对购买记录，避免重复操作。<a href="https://support.apple.com/en-us/108096">查看 Apple 购买帮助</a></p>
+      </details>
+      <details>
+        <summary>如何添加待机显示小组件？</summary>
+        <p>充电时把 iPhone 横放并锁屏。进入待机显示后，长按小组件区域，选择添加小组件，搜索「开合有度」，再选择「光学表盘待机钟」或「光学专注计时器」。</p>
+      </details>
+      <a class="related" href="./privacy.html#zh">隐私政策 →</a>
+    </article>
+
+    <footer>
+      <span>© 2026 Wonderland Apps</span>
+      <a href="mailto:wldstudio@icloud.com">wldstudio@icloud.com</a>
+    </footer>
+  </main>
+  <script>
+    // Both translations remain available as linked sections without JavaScript.
+    function showTranslation() {
+      const hash = location.hash;
+      const zh = hash === '#zh' || (hash !== '#en' && /^zh/i.test(navigator.language));
+      const selected = zh ? 'zh' : 'en';
+      for (const article of document.querySelectorAll('article')) {
+        article.hidden = article.id !== selected;
+      }
+      for (const link of document.querySelectorAll('.langs a')) {
+        if (link.hash === '#' + selected) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      }
+      document.documentElement.lang = zh ? 'zh-Hans' : 'en';
+      document.title = document.querySelector('#' + selected + ' h1').textContent + (zh ? ' · 开合有度' : ' · FoldGauge');
+    }
+    showTranslation();
+    window.addEventListener('hashchange', showTranslation);
+  </script>
+</body>
+</html>

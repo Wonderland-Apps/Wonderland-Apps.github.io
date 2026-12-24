@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy · FoldGauge — 隐私政策 · 开合有度</title>
+  <meta name="description" content="How FoldGauge handles measurements, camera access, logbook photos and purchases on iPhone. 了解开合有度如何处理测量、相机、照片与购买信息。" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #fff;
+      --text: #111318;
+      --muted: #515a67;
+      --border: rgba(17, 19, 24, .11);
+      --accent: #08745f;
+      --soft: #e8f7f2;
+      --amber: #db6900;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0d10;
+        --card: #16181e;
+        --text: #f3f5f8;
+        --muted: #b6beca;
+        --border: rgba(255, 255, 255, .12);
+        --accent: #43e0bb;
+        --soft: #15332e;
+        --amber: #ffb24e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-wrap: anywhere;
+    }
+    main { max-width: 780px; margin: auto; padding: 32px 20px 52px; }
+    nav, footer, .brand, .langs, .home { display: flex; align-items: center; }
+    nav, footer { flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 14px; }
+    nav { margin-bottom: 22px; }
+    a { color: var(--accent); font-weight: 600; text-underline-offset: .19em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 5px; }
+    .home { gap: 7px; min-height: 44px; text-decoration: none; }
+    .langs { gap: 2px; }
+    .langs a { padding: 10px 13px; border-radius: 24px; text-decoration: none; font-size: 14px; line-height: 24px; color: var(--muted); }
+    .langs a[aria-current], .langs a:hover { background: var(--soft); color: var(--accent); }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: clamp(20px, 5vw, 38px); scroll-margin-top: 90px; }
+    article + article { margin-top: 22px; }
+    article[hidden] { display: none; }
+    .brand { gap: 9px; font-weight: 650; font-size: 16px; }
+    .brand svg { width: 31px; height: 31px; }
+    .brand span { color: var(--muted); font-weight: 500; }
+    h1 { font-size: clamp(28px, 5vw, 36px); line-height: 1.2; margin: 19px 0 6px; letter-spacing: -.03em; }
+    h2 { font-size: 19px; line-height: 1.4; margin: 0 0 8px; }
+    h2, summary { text-wrap: pretty; }
+    .meta { font-size: 14px; margin: 0; }
+    p { margin: 8px 0 0; color: var(--muted); }
+    :lang(zh-Hans) p { line-height: 1.8; }
+    strong { color: var(--text); font-weight: 600; }
+    .intro { background: var(--soft); border-radius: 12px; color: var(--text); padding: 16px 18px; margin: 24px 0; }
+    .intro p { color: inherit; margin: 0; }
+    .intro a { display: inline-block; margin-top: 6px; }
+    section { margin-top: 26px; }
+    section + section, details + details { border-top: 1px solid var(--border); }
+    section + section { padding-top: 22px; margin-top: 22px; }
+    .related { display: inline-block; margin-top: 24px; padding: 8px 0; }
+    footer { margin-top: 22px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 510px) {
+      main { padding: 14px 12px 36px; }
+      nav { margin: 0 4px 12px; gap: 4px; }
+      article { border-radius: 16px; }
+      .langs a { font-size: 13px; padding: 10px 9px; }
+      .intro { padding: 14px; margin: 19px 0; }
+      footer { justify-content: center; flex-direction: column; gap: 6px; }
+    }
+    @media print {
+      nav { display: none; }
+      main, article { background: white; padding: 0; border: 0; }
+      section, details { break-inside: avoid; }
+    }
+
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Wonderland Apps">
+      <a class="home" href="../index.html">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10H3m6-6-6 6 6 6"/></svg>
+        Wonderland Apps
+      </a>
+      <div class="langs">
+        <a href="#en" lang="en" hreflang="en">English</a>
+        <a href="#zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </nav>
+
+    <article id="en" lang="en">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 26a21 21 0 0 1 21-21" stroke="var(--muted)" stroke-width="1.3" stroke-dasharray="1 3"/>
+          <path d="M5 26h24M5 26 22 7" />
+          <path d="M16 26a11 11 0 0 0-3.64-8.18" stroke="var(--amber)" />
+          <circle cx="5" cy="26" r="2.7" fill="var(--card)" />
+        </svg>
+        FoldGauge <span lang="zh-Hans">开合有度</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Updated December 25, 2026 · iPhone</p>
+      <p class="intro">FoldGauge works without an account. Your measurements are calculated on your iPhone. Wonderland Apps does not receive your readings or photos unless you choose to send them to us.</p>
+
+      <section>
+        <h2>What FoldGauge measures</h2>
+        <p>The ruler uses screen calibration and the positions you select. Level and Tilt use motion data to determine orientation. On iPhone Duo, FoldGauge also uses the hinge angle to measure openings, match angles and calculate distances.</p>
+        <p>Size guides use the positions and dimensions you measure to estimate ring size, wrist circumference or glasses frame dimensions. Touching a guide gives the app a position on the screen. It does not scan your fingerprint or identify you.</p>
+      </section>
+
+      <section>
+        <h2>When the camera turns on</h2>
+        <p><strong>Cover display.</strong> On iPhone Duo, Cover Sync is on by default. Using Caliper on the inner display can start a camera session so iOS can show the reading on the cover display. This feature discards the camera frames without saving or transmitting them. You can turn off Cover Sync in Caliper.</p>
+        <p><strong>Logbook photos.</strong> If you take a photo or choose one with the system photo picker, FoldGauge can save a resized copy with your record. Saving an annotated image to Photos requires permission to add images. You can review camera and photo permissions in iPhone Settings.</p>
+      </section>
+
+      <section>
+        <h2>What stays on your device</h2>
+        <p>The logbook can store readings, units, dates, titles, notes, photos and annotations. FoldGauge also saves preferences, calibration values, the last hinge angle and challenge scores locally. Its widgets can use the selected skin, Pro status and last hinge angle. The focus timer stores its duration and start and end times.</p>
+        <p>FoldGauge does not sync your logbook to a developer server. Your device backups and iCloud Photos settings may separately affect where copies are kept.</p>
+      </section>
+
+      <section>
+        <h2>Copying, sharing and deleting</h2>
+        <p>Copy puts the selected text on the system clipboard. Share sends the content you choose, such as a reading, photo or card, to the destination you select. That destination handles the copy under its own privacy practices.</p>
+        <p>Records stay in the logbook until you delete them. Delete a single record or use <strong>Settings → Clear All Measurements</strong> to remove the records and their attached photos and annotations. Deleting the app removes its local data. Manage exported copies, shared items and backups separately.</p>
+      </section>
+
+      <section>
+        <h2>Apple purchases and diagnostics</h2>
+        <p>Apple processes optional one-time Pro purchases and restores. FoldGauge checks the transaction through StoreKit and saves your access status on the device. We do not receive your payment card details or Apple Account password.</p>
+        <p>FoldGauge has no advertising, tracking or third-party analytics SDKs. We do not sell personal data. iOS may keep diagnostic logs. If you opt into sharing diagnostics, Apple may provide crash reports or usage statistics to developers under <a href="https://www.apple.com/legal/privacy/en-ww/">Apple’s privacy policy</a>.</p>
+      </section>
+
+      <section>
+        <h2>This website and support email</h2>
+        <p>GitHub Pages hosts this website. GitHub logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. These pages do not add analytics or advertising trackers.</p>
+        <p>If you email us, we use your address, message and any attachments to respond and resolve your request. We retain this correspondence only as long as needed for support or legal obligations. Please remove sensitive details before sending screenshots.</p>
+      </section>
+
+      <section>
+        <h2>Questions and updates</h2>
+        <p>Contact Wonderland Apps at <a href="mailto:wldstudio@icloud.com">wldstudio@icloud.com</a> with privacy questions or to request access to, correction of or deletion of information you sent us. We cannot access your local logbook. We publish changes to this policy here and update the date above.</p>
+      </section>
+      <a class="related" href="./support.html#en">Support &amp; FAQ →</a>
+    </article>
+
+    <article id="zh" lang="zh-Hans">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 26a21 21 0 0 1 21-21" stroke="var(--muted)" stroke-width="1.3" stroke-dasharray="1 3"/>
+          <path d="M5 26h24M5 26 22 7" />
+          <path d="M16 26a11 11 0 0 0-3.64-8.18" stroke="var(--amber)" />
+          <circle cx="5" cy="26" r="2.7" fill="var(--card)" />
+        </svg>
+        FoldGauge <span lang="zh-Hans">开合有度</span>
+      </div>
+      <h1>隐私政策</h1>
+      <p class="meta">更新于 2026 年 12 月 25 日 · iPhone</p>
+      <p class="intro">「开合有度」无需注册，测量计算在你的 iPhone 上完成。除非你主动发给我们，Wonderland Apps 不会收到你的测量读数或照片。</p>
+
+      <section>
+        <h2>测量时会用到哪些数据</h2>
+        <p>直尺根据屏幕校准数据和你选定的位置计算长度。水平仪和倾角仪通过运动传感器判断设备姿态。在 iPhone Duo 上，App 还会读取铰链角度，用来测开度、复刻角度和计算卡尺间距。</p>
+        <p>生活尺码根据你标记的位置和测得的尺寸，估算戒圈号、腕围或镜框尺寸。触摸手指图示时，App 只用触点来确定位置，不会扫描指纹或识别你的身份。</p>
+      </section>
+
+      <section>
+        <h2>相机会在什么时候开启</h2>
+        <p><strong>外屏读数。</strong>iPhone Duo 的「外屏同步」默认开启。在内屏使用卡尺时，App 可能会启动相机会话，让系统在外屏显示读数。此功能会直接丢弃相机画面，不保存也不传输。你可以在卡尺页面关闭「外屏同步」。</p>
+        <p><strong>记录本照片。</strong>当你主动拍照或通过系统照片选择器选取图片时，App 可以将缩小后的副本附在记录中。将标注图保存到系统相册时，App 会请求添加照片的权限。你可以在 iPhone「设置」中查看和调整相机与照片权限。</p>
+      </section>
+
+      <section>
+        <h2>哪些内容会保存在设备上</h2>
+        <p>记录本可以保存读数、单位、时间、标题、备注、照片和标注。App 还会在本机保存偏好设置、校准值、最近一次开合角度和挑战成绩。小组件可以使用所选皮肤、Pro 状态和最近一次开合角度。专注计时器会保存计时时长和起止时间。</p>
+        <p>「开合有度」不会把记录本同步到开发者的服务器。设备备份和「iCloud 照片」可能会另存副本，具体取决于你的系统设置。</p>
+      </section>
+
+      <section>
+        <h2>如何复制、分享和删除</h2>
+        <p>点击「复制」会把选中的文字写入系统剪贴板。分享读数、照片或分享卡时，内容会交给你选择的应用或服务。对方将按自己的隐私政策处理这份副本。</p>
+        <p>记录会一直保留到你删除为止。你可以在记录本中删除单条记录，也可以前往<strong>「设置」→「清空全部测量记录」</strong>，一并删除记录及其附带的照片和标注。删除 App 会移除其本地数据。已导出的图片、已分享的内容和备份需要在相应位置另行管理。</p>
+      </section>
+
+      <section>
+        <h2>购买和诊断信息</h2>
+        <p>Pro 是可选的一次性买断项目，购买和恢复购买由 Apple 处理。App 通过 StoreKit 核验交易，并在设备上保存解锁状态。我们不会收到你的支付卡信息或 Apple 账户密码。</p>
+        <p>App 不含广告，也没有接入第三方统计或追踪服务。我们不出售个人信息。iOS 可能保留诊断日志。如果你选择共享诊断信息，Apple 可能会按其<a href="https://www.apple.com/legal/privacy/en-ww/">隐私政策</a>向开发者提供崩溃报告或使用统计。</p>
+      </section>
+
+      <section>
+        <h2>访问网站和联系支持</h2>
+        <p>本网站由 GitHub Pages 托管。出于安全考虑，GitHub 会记录访客的 IP 地址。详情见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。本页面没有额外添加统计或广告追踪工具。</p>
+        <p>如果你发邮件给我们，我们会使用你的邮箱地址、邮件内容和附件回复并解决问题。邮件只在处理请求或履行法定义务所需的期限内保留。发送截图前，请先遮盖敏感信息。</p>
+      </section>
+
+      <section>
+        <h2>联系我们与政策更新</h2>
+        <p>如有隐私问题，或希望查阅、更正、删除你曾发给我们的信息，请联系 Wonderland Apps 的 <a href="mailto:wldstudio@icloud.com">wldstudio@icloud.com</a>。我们无法访问你设备上的记录本。政策变更会在本页公布，并更新页首日期。</p>
+      </section>
+      <a class="related" href="./support.html#zh">技术支持与常见问题 →</a>
+    </article>
+
+    <footer>
+      <span>© 2026 Wonderland Apps</span>
+      <a href="mailto:wldstudio@icloud.com">wldstudio@icloud.com</a>
+    </footer>
+  </main>
+  <script>
+    // Both translations remain available as linked sections without JavaScript.
+    function showTranslation() {
+      const hash = location.hash;
+      const zh = hash === '#zh' || (hash !== '#en' && /^zh/i.test(navigator.language));
+      const selected = zh ? 'zh' : 'en';
+      for (const article of document.querySelectorAll('article')) {
+        article.hidden = article.id !== selected;
+      }
+      for (const link of document.querySelectorAll('.langs a')) {
+        if (link.hash === '#' + selected) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      }
+      document.documentElement.lang = zh ? 'zh-Hans' : 'en';
+      document.title = document.querySelector('#' + selected + ' h1').textContent + (zh ? ' · 开合有度' : ' · FoldGauge');
+    }
+    showTranslation();
+    window.addEventListener('hashchange', showTranslation);
+  </script>
+</body>
+</html>

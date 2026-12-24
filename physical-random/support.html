@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Physical Random Number (物理随机数)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #111318;
+      --muted: #5a6170;
+      --border: rgba(17, 19, 24, 0.1);
+      --accent: #0ea585;
+      --accent-soft: rgba(14, 165, 133, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0d10;
+        --card: #16181e;
+        --text: #f3f5f8;
+        --muted: #9aa3b2;
+        --border: rgba(255, 255, 255, 0.09);
+        --accent: #2ee3b8;
+        --accent-soft: rgba(46, 227, 184, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .topbar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: clamp(24px, 4.5vw, 32px);
+      line-height: 1.25;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 20px;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 22px 0 6px;
+    }
+    p {
+      font-size: 15px;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    a.email {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <a href="../index.html">← Wonderland Apps</a>
+      <a class="pill" href="./privacy.html">Privacy Policy / 隐私政策</a>
+    </nav>
+
+    <section class="card">
+      <h1>Support &amp; FAQ · 技术支持</h1>
+      <p class="meta">Physical Random Number (物理随机数) · iPhone, iPad &amp; Mac</p>
+
+      <h2>Contact Support / 联系我们</h2>
+      <p>
+        Need help, want to report an issue, or have a feature suggestion? Email us anytime at
+        <a class="email" href="mailto:wldstudio@icloud.com">wldstudio@icloud.com</a>. We typically respond within 24–48 hours.
+      </p>
+      <p>
+        使用中遇到问题或有任何功能建议，欢迎随时发送邮件至
+        <a class="email" href="mailto:wldstudio@icloud.com">wldstudio@icloud.com</a>，我们通常会在 24–48 小时内回复。
+      </p>
+
+      <h2>How do I restore my Pro Lifetime purchase? / 如何恢复 Pro 永久买断？</h2>
+      <p>
+        Open <strong>Physical Random Number</strong>, tap the top-right status button (or any Pro feature), and tap <strong>Restore Purchase</strong> at the bottom of the Pro sheet while signed into the same Apple Account. Your one-time lifetime unlock syncs across iPhone, iPad, and Mac at no extra cost.
+      </p>
+      <p>
+        在同一 Apple 账户下打开「物理随机数」，点击右上角免费额度胶囊（或任意 Pro 入口），在买断弹窗底部点击<strong>「恢复购买」</strong>即可在 iPhone、iPad 与 Mac 间同步永久权益，无需重复付费。
+      </p>
+
+      <h2>Does the app capture photos or record audio? / 开启摄像头或麦克风会拍照或录音吗？</h2>
+      <p>
+        Never. Sensor channels read only the least-significant noise bits in RAM and immediately discard every buffer. No images, videos, or audio recordings are ever created, stored, or uploaded.
+      </p>
+      <p>
+        绝不会。摄像头与麦克风通道仅在内存中提取最低有效位物理热噪声后立即丢弃缓冲，绝不拍照、录像、录音或上传任何数据。
+      </p>
+
+      <h2>How do I get the highest physical entropy rate? / 如何获得更高的物理采熵速率？</h2>
+      <p>
+        On the <strong>Sensors</strong> tab, enable all available hardware sensors. Covering the camera lens gently places the CMOS sensor into pure dark-current thermal noise mode, and gliding across the <strong>Chaos Pad</strong> rapidly tops up the physical entropy pool.
+      </p>
+      <p>
+        在「物理熵源」页开启全部硬件传感器即可并行采熵；轻遮镜头可进入纯暗电流热噪声模式，在「混沌触控板」上随意滑动也可瞬时快速补熵。
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Wonderland Apps · <a class="email" href="mailto:wldstudio@icloud.com">wldstudio@icloud.com</a>
+    </footer>
+  </main>
+</body>
+</html>

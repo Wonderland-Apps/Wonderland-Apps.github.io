@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Physical Random Number (物理随机数)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #111318;
+      --muted: #5a6170;
+      --border: rgba(17, 19, 24, 0.1);
+      --accent: #0ea585;
+      --accent-soft: rgba(14, 165, 133, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0d10;
+        --card: #16181e;
+        --text: #f3f5f8;
+        --muted: #9aa3b2;
+        --border: rgba(255, 255, 255, 0.09);
+        --accent: #2ee3b8;
+        --accent-soft: rgba(46, 227, 184, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .topbar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .lang-nav {
+      display: inline-flex;
+      gap: 8px;
+    }
+    .pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: clamp(24px, 4.5vw, 32px);
+      line-height: 1.25;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 22px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 26px 0 8px;
+      color: var(--text);
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--muted);
+    }
+    strong {
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .highlight {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin: 14px 0 20px;
+      color: var(--text);
+      font-size: 14.5px;
+    }
+    a.email {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <a href="../index.html">← Wonderland Apps</a>
+      <div class="lang-nav">
+        <a class="pill" href="#en">English</a>
+        <a class="pill" href="#zh">简体中文</a>
+        <a class="pill" href="./support.html">Support</a>
+      </div>
+    </nav>
+
+    <article id="en" class="card">
+      <h1>Privacy Policy — Physical Random Number</h1>
+      <p class="meta">Effective Date: December 25, 2026 · Platforms: iOS, iPadOS, and macOS · Developer: Wonderland Apps</p>
+
+      <div class="highlight">
+        <strong>Summary:</strong> Physical Random Number operates 100% on-device. We collect, store, track, and transmit <strong>zero</strong> personal data.
+      </div>
+
+      <h2>1. Zero Data Collection</h2>
+      <p>
+        <strong>Physical Random Number</strong> is built with privacy as a core principle. All physical entropy harvesting, statistical conditioning, random number generation, and local data processing are performed <strong>entirely on your device</strong>.
+      </p>
+      <p>
+        We do <strong>not</strong> collect, store, sell, share, or transmit any personal information, device identifiers, location data, usage analytics, or crash telemetry. The App contains <strong>no third-party analytics, advertising, or tracking SDKs</strong>, and requires no account registration.
+      </p>
+
+      <h2>2. Hardware Sensor Permissions (In-Memory Only)</h2>
+      <p>
+        To harvest genuine hardware-backed physical randomness, the App may request access to optional device sensors. All raw sensor samples are processed strictly in volatile memory (RAM) to extract low-order physical noise bits and are discarded immediately:
+      </p>
+      <ul>
+        <li><strong>Camera (Optional, Pro Feature):</strong> Reads transient pixel buffers strictly in memory to extract least-significant-bit (LSB) CMOS dark-current and photon shot noise. <strong>No photos, videos, or recognizable images are ever captured, saved, displayed, or transmitted.</strong></li>
+        <li><strong>Microphone (Optional, Pro Feature):</strong> Reads raw audio input buffers in measurement mode strictly in memory to extract the lowest analog-to-digital converter (ADC) thermal noise bits. <strong>No audio or voice is ever recorded, transcribed, saved, or transmitted.</strong></li>
+        <li><strong>Motion Sensors (iOS / iPadOS):</strong> Samples low-order floating-point mantissa fluctuations from the accelerometer, gyroscope, magnetometer, and barometer strictly in memory. Motion readings are never stored or used for activity or location tracking.</li>
+      </ul>
+      <p>You can enable or revoke any sensor permission at any time in your device's system <strong>Settings</strong>.</p>
+
+      <h2>3. Clipboard &amp; Local File Processing</h2>
+      <p>
+        When you explicitly tap <strong>Paste</strong> or <strong>Import</strong> in the <strong>Random Inject</strong> tool (for Markdown, CSV, TSV, LaTeX, or plain-text data), the App accesses your clipboard or chosen file strictly upon your direct action and processes everything locally on-device. Neither your input nor generated outputs ever leave your device.
+      </p>
+
+      <h2>4. Local Preferences &amp; In-App Purchases</h2>
+      <ul>
+        <li><strong>On-Device Preferences:</strong> Daily free-tier counts and local app preferences are stored exclusively on your device using Apple's local <code>UserDefaults</code>.</li>
+        <li><strong>In-App Purchases:</strong> The optional one-time <strong>Pro Lifetime</strong> unlock is processed entirely by Apple via <strong>StoreKit 2</strong>. We never receive, access, or store your payment credentials, Apple Account information, or billing details.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Because Physical Random Number collects no personal data from any user, it complies with applicable children's privacy regulations (including COPPA) and is safe for users of all ages (4+).
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        If we update this Privacy Policy in the future, the revised policy and updated effective date will be published at this URL.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions regarding this Privacy Policy or our privacy practices, please contact us at:<br />
+        <a class="email" href="mailto:wldstudio@icloud.com">wldstudio@icloud.com</a>
+      </p>
+    </article>
+
+    <article id="zh" class="card">
+      <h1>隐私政策 — 物理随机数（Physical Random Number）</h1>
+      <p class="meta">生效日期：2026 年 12 月 25 日 · 适用平台：iOS、iPadOS 与 macOS · 开发者：Wonderland Apps</p>
+
+      <div class="highlight">
+        <strong>核心说明：</strong>「物理随机数」100% 在您的设备本地离线运行。我们<strong>不收集、不存储、不追踪、不上传</strong>任何个人数据。
+      </div>
+
+      <h2>1. 零数据收集</h2>
+      <p>
+        <strong>物理随机数（Physical Random Number）</strong> 高度重视您的隐私安全。本应用的所有物理熵采集、统计提纯、真随机数生成及数据随机注入处理均<strong>完全在您的设备本地离线完成</strong>。
+      </p>
+      <p>
+        我们<strong>不会</strong>收集、存储、出售、共享或向任何服务器传输您的个人信息、设备标识符、位置信息或使用日志。本应用<strong>不含任何第三方广告、统计分析或追踪 SDK</strong>，也无需注册或登录账号。
+      </p>
+
+      <h2>2. 硬件传感器权限说明（仅限内存实时提取）</h2>
+      <p>
+        为从真实物理世界中提取硬件随机噪声，本应用可能会请求以下可选传感器权限。所有原始采样仅在设备运行内存（RAM）中瞬时提取最低有效位噪声后立即丢弃：
+      </p>
+      <ul>
+        <li><strong>摄像头权限（可选，Pro 功能）：</strong> 仅在内存中读取像素缓冲区的最低有效位，用于提取 CMOS 暗电流与光子散粒噪声。<strong>本应用绝不拍照、绝不录像，也绝不保存、展示或上传任何图像画面。</strong></li>
+        <li><strong>麦克风权限（可选，Pro 功能）：</strong> 仅在无降噪测量模式下于内存中提取音频模拟电路底噪的最低量化位。<strong>本应用绝不录音、绝不进行语音识别，也绝不保存或传输任何音频内容。</strong></li>
+        <li><strong>运动与健身传感器（iOS / iPadOS）：</strong> 仅在内存中读取加速度计、陀螺仪、磁力计与气压计的微机电热涨落尾数位，绝不用于行为追踪或定位记录。</li>
+      </ul>
+      <p>您可随时在设备的系统「设置」中开启或关闭上述任意传感器权限。</p>
+
+      <h2>3. 剪贴板与本地文件导入</h2>
+      <p>
+        当您在「随机注入」功能中主动点击<strong>「粘贴识别」</strong>或<strong>「导入文件」</strong>（如 Markdown、CSV、TSV、LaTeX 或纯文本文件）时，本应用仅在您主动触发的瞬间于设备本地读取并处理数据，所有输入与输出内容均保留在您本机，绝不上传至任何外部服务器。
+      </p>
+
+      <h2>4. 本地偏好设置与 App 内购买</h2>
+      <ul>
+        <li><strong>本地存储：</strong> 免费版每日剩余次数与基础偏好设置仅保存在您本机的系统本地存储（<code>UserDefaults</code>）中。</li>
+        <li><strong>App 内购买：</strong> 可选的 <strong>Pro 一次性永久买断</strong> 全部通过 Apple 官方 <strong>StoreKit 2</strong> 完成支付与权益验证。我们不会接触、收集或存储您的支付方式、Apple 账户或账单信息。</li>
+      </ul>
+
+      <h2>5. 儿童隐私保护</h2>
+      <p>
+        本应用不向任何用户收集任何个人信息，符合儿童隐私保护相关规范，适合所有年龄段（4+）安全使用。
+      </p>
+
+      <h2>6. 隐私政策更新</h2>
+      <p>
+        如本隐私政策日后发生变更，我们将在本页面发布最新版本并更新生效日期。
+      </p>
+
+      <h2>7. 联系我们</h2>
+      <p>
+        如您对本隐私政策有任何疑问，请通过以下方式联系我们：<br />
+        <a class="email" href="mailto:wldstudio@icloud.com">wldstudio@icloud.com</a>
+      </p>
+    </article>
+
+    <footer>
+      © 2026 Wonderland Apps · <a class="email" href="./support.html">Support / 技术支持</a>
+    </footer>
+  </main>
+</body>
+</html>
